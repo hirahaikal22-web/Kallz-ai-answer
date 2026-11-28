@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KALLZ AI ANSWER</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#0b0a0e;color:#fff;
+ font-family:Arial,sans-serif;
+ background-image:radial-gradient(ellipse at 15% 10%,#54207855,transparent 45%),
+ radial-gradient(ellipse at 90% 80%,#7222a633,transparent 45%);
+}
+header{
+ padding:20px 7%;display:flex;justify-content:space-between;
+ align-items:center;border-bottom:1px solid #ffffff18;
+}
+.logo{font-size:22px;font-weight:1000;letter-spacing:1px}
+.logo span{color:#c16aff}
+nav{color:#aaa;font-size:12px}
+main{max-width:950px;margin:auto;padding:35px 18px}
+.tag{
+ display:inline-block;padding:8px 13px;border:1px solid #a855f7;
+ color:#d9a5ff;border-radius:30px;font-size:11px;
+ letter-spacing:2px;
+}
+h1{
+ font-size:clamp(42px,10vw,78px);line-height:.95;
+ margin:24px 0 12px;font-weight:1000;letter-spacing:-3px;
+ text-shadow:3px 3px #7522a8;
+}
+h1 span{color:#bd68ff}
+.subtitle{color:#aaa;line-height:1.7;font-size:14px}
+.panel{
+ margin-top:35px;padding:22px;
+ background:linear-gradient(145deg,#21182a,#100e15);
+ border:1px solid #7133a0;border-radius:20px;
+ box-shadow:0 0 35px #8b36d322;
+}
+.panel h2{font-size:19px;margin:0 0 8px}
+.hint{font-size:12px;color:#aaa;margin-bottom:18px}
+textarea{
+ width:100%;height:130px;resize:vertical;
+ background:#0c0a10;border:1px solid #49345a;
+ color:white;padding:15px;border-radius:12px;
+ outline:none;font-size:14px;
+}
+textarea:focus{border-color:#c16aff}
+input[type=file]{
+ width:100%;margin:14px 0;color:#bbb;font-size:12px;
+}
+button{
+ width:100%;padding:16px;border:0;border-radius:12px;
+ background:linear-gradient(90deg,#7725bd,#bd55ff);
+ color:white;font-size:14px;font-weight:900;
+ letter-spacing:1px;cursor:pointer;
+ box-shadow:0 5px 22px #9b35d944;
+}
+button:disabled{opacity:.6}
+.answer{
+ display:none;margin-top:22px;padding:18px;
+ background:#100d16;border:1px solid #8045a8;
+ border-radius:14px;line-height:1.7;
+ white-space:pre-wrap;overflow-wrap:anywhere;
+}
+.features{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:12px;margin-top:25px;
+}
+.feature{
+ padding:17px;background:#17121d;
+ border:1px solid #ffffff15;border-radius:13px;
+}
+.feature b{color:#d49aff;font-size:13px}
+.feature p{color:#999;font-size:11px;margin-bottom:0}
+footer{text-align:center;color:#777;font-size:11px;padding:30px}
+@media(max-width:500px){
+ header{padding:18px}
+ main{padding:30px 15px}
+ .panel{padding:17px}
+}
+
+.profile-avatar {
+ width:75px;height:75px;border-radius:50%;
+ display:flex;align-items:center;justify-content:center;
+ font-size:38px;background:linear-gradient(135deg,#542078,#bd68ff);
+ border:3px solid #bd68ff;
+ box-shadow:0 0 20px #a855f7;
+ margin:15px auto 8px;
+}
+.profile-label {
+ text-align:center;color:#d49aff;
+ font-size:13px;font-weight:bold;letter-spacing:2px;
+}
+
+
+
+.haikal-profile{text-align:center;margin:18px auto 25px}
+.haikal-body{position:relative;width:150px;height:165px;margin:auto}
+.haikal-face{position:absolute;z-index:2;top:5px;left:48px;
+width:54px;height:65px;border-radius:45% 45% 48% 48%;
+background:linear-gradient(145deg,#f5c49d,#d68c65);
+border:2px solid #bd68ff;box-shadow:0 0 15px #a855f7;overflow:hidden}
+.hair{position:absolute;top:-5px;left:0;width:54px;height:25px;
+background:#171019;border-radius:50% 50% 30% 30%}
+.eyes{position:absolute;top:34px;width:100%;font-size:9px;
+color:#171019;text-align:center}
+.mouth{position:absolute;top:48px;left:22px;width:10px;height:5px;
+border-bottom:2px solid #713c39;border-radius:50%}
+.haikal-neck{position:absolute;top:64px;left:66px;width:20px;height:20px;
+background:#d68c65}
+.haikal-shirt{position:absolute;top:78px;left:13px;width:124px;height:82px;
+background:linear-gradient(145deg,#292033,#09070e);
+border:2px solid #a855f7;border-radius:35px 35px 10px 10px;
+box-shadow:0 0 20px #8125c7}
+.haikal-shirt:after{content:"KALLZ";position:absolute;top:30px;left:0;
+width:100%;text-align:center;color:#d49aff;font-size:15px;
+font-weight:900;letter-spacing:3px}
+.haikal-name{color:#d49aff;font-size:13px;font-weight:900;
+letter-spacing:3px;margin-top:2px}
+
+
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">KALLZ <span>AI</span></div>
+
+<div class="haikal-profile">
+ <div class="haikal-body">
+  <div class="haikal-shirt"></div>
+  <div class="haikal-neck"></div>
+  <div class="haikal-face">
+   <div class="hair"></div>
+   <div class="eyes">● ●</div>
+   <div class="mouth"></div>
+  </div>
+ </div>
+ <div class="haikal-name">HAIKAL ✦</div>
+</div>
+
+  <div class="haikal-name">HAIKAL</div>
+</div>
+
+ <nav>POWERED BY GEMINI ✦</nav>
+</header>
+
+<main>
+ <div class="tag">✦ AI SMART ANSWER SYSTEM</div>
+
+ <h1>YOUR<br><span>ANSWER.</span></h1>
+ <p class="subtitle">
+ Selamat datang di KALLZ AI ANSWER.<br>
+ Masukkan soalmu dan biarkan AI membantu menjelaskan jawabannya.
+ </p>
+
+ <section class="panel">
+  <h2>✦ MASUKKAN SOAL</h2>
+  <p class="hint">Ketik pertanyaan atau upload foto soal kamu.</p>
+
+  <textarea id="question" placeholder="Tulis soal kamu di sini..."></textarea>
+
+  <input type="file" id="image" accept="image/*">
+
+  <button id="ask" onclick="askAI()">⚡ JAWAB SOAL</button>
+
+  <div class="answer" id="answer"></div>
+ </section>
+
+ <section class="features">
+  <div class="feature">
+   <b>⚡ SMART ANSWER</b>
+   <p>Bantuan menjawab berbagai pertanyaan.</p>
+  </div>
+  <div class="feature">
+   <b>✦ GEMINI AI</b>
+   <p>Didukung teknologi Google Gemini.</p>
+  </div>
+  <div class="feature">
+   <b>📷 IMAGE INPUT</b>
+   <p>Kirim foto soal untuk dianalisis.</p>
+  </div>
+  <div class="feature">
+   <b>💜 SIMPLE DESIGN</b>
+   <p>Tampilan modern dan mudah digunakan.</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ KALLZ AI ANSWER © 2026<br>
+ BUILT WITH 💜 FOR LEARNING
+</footer>
+
+<script>
+async function askAI(){
+ const question=document.getElementById("question").value.trim();
+ const file=document.getElementById("image").files[0];
+ const answer=document.getElementById("answer");
+ const button=document.getElementById("ask");
+
+ if(!question && !file){
+  alert("Masukkan soal atau upload foto terlebih dahulu!");
+  return;
+ }
+
+ const form=new FormData();
+ form.append("question",question);
+ if(file) form.append("image",file);
+
+ button.disabled=true;
+ button.textContent="⏳ SEDANG MEMPROSES...";
+ answer.style.display="block";
+ answer.textContent="KALLZ AI sedang membaca soal kamu...";
+
+ try{
+  const response=await fetch("/ask",{method:"POST",body:form});
+  const data=await response.json();
+  if(!response.ok) throw new Error(data.answer || "Terjadi kesalahan.");
+  answer.textContent=data.answer || "Jawaban kosong.";
+ }catch(error){
+  answer.textContent="Gagal menjawab: "+error.message;
+ }finally{
+  button.disabled=false;
+  button.textContent="⚡ JAWAB SOAL";
+ }
+}
+</script>
+</body>
+</html>
